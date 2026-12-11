@@ -1,0 +1,27 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+android {
+    namespace 'app.netledger'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'app.netledger.atlas'
+        minSdk 29
+        targetSdk 35
+        versionCode 2
+        versionName '2.0'
+    }
+    sourceSets.main {
+        manifest.srcFile 'AndroidManifest.xml'
+        java.srcDirs = ['java']
+        res.srcDirs = ['res']
+        assets.srcDirs = ['assets']
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+dependencies {
+    implementation files('libs/tunnel.aar','libs/maxmind-db-2.1.0.jar')
+}

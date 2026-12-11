@@ -1,0 +1,2 @@
+IP Geolocation and ASN data by DB-IP (https://db-ip.com/), December 2026 Lite editions, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Databases distributed unchanged. Display labels and visualization by NetLedger.
+Globe land geometry derived from Natural Earth 1:110m physical land, public domain (https://www.naturalearthdata.com/).
